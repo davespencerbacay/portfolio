@@ -102,8 +102,8 @@ const Home: React.FC = () => {
             <Services />
             <Divider />
 
-            <Projects />
-            <Divider />
+            {/* <Projects /> */}
+            {/* <Divider /> */}
 
             <Contact />
           </Grid>

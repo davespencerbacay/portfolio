@@ -1,21 +1,106 @@
 [
+  
   {
+    "title": "Audit Management System",
+    "description": "## Overview\n\nA comprehensive audit application built with **ReactJS** and **.NET** backend, enabling users to manage and customize forms based on their specific requirements.\n\n### Key Features\n- **Form Designer**: Intuitive drag-and-drop interface for creating custom audit forms\n- **Dynamic Forms**: User-generated forms with flexible field configurations\n- **Pre-built Templates**: Ready-to-use custom forms designed by developers for common audit scenarios\n- **Form Management**: Full CRUD operations for form templates and submissions\n\n### Technical Highlights\n- Component-based form builder with real-time preview\n- Role-based access control for form management\n- Data validation and audit trail logging\n- Export capabilities for audit reports\n\n> Empowering auditors with flexible, customizable forms tailored to their workflow.",
+    "startDate": "2024-01-15",
+    "endDate": "2024-05-30",
+    "images": [
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267508/images/CLA/1_krmvzt.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267508/images/CLA/1_krmvzt.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267507/images/CLA/2_djbgzr.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267507/images/CLA/2_djbgzr.png"
+      }
+    ],
+    "techStack": [
+      "ReactJS",
+      ".NET",
+      "SQL Server",
+      "TypeScript",
+      "Material UI"
+    ]
+  },
+  {
+    "title": "Enterprise Tax & Expense Platform",
+    "description": "## Overview\n\nAn enterprise-grade application built with **ReactJS** and **.NET** for tracking taxes across partner companies and employees, with integrated expense management and identity access control.\n\n### Core Modules\n\n#### Tax Tracking\n- Monitor tax obligations per partner company\n- Employee tax contribution tracking\n- Automated tax calculations and reporting\n\n#### Ticketing System\n- Expense claims for international travel\n- Complete expense tracking including flights, accommodation, meals, and incidentals\n- Approval workflow for expense reimbursements\n\n#### IAM System\n- Role-based feature restrictions\n- Granular permission management\n- User access auditing and compliance\n\n### Technical Stack\n- Secure authentication with JWT tokens\n- Real-time notifications for ticket updates\n- Comprehensive reporting dashboard\n\n> Streamlining tax compliance and expense management for multinational operations.",
+    "startDate": "2024-06-01",
+    "endDate": "2024-11-15",
+    "images": [
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/EY/1_kepoug.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/EY/1_kepoug.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/EY/2_m017pk.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/EY/2_m017pk.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/EY/3_londdh.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/EY/3_londdh.png"
+      }
+    ],
+    "techStack": [
+      "ReactJS",
+      ".NET",
+      "SQL Server",
+      "TypeScript",
+      "Azure"
+    ]
+  },
+  {
+    "title": "Electronics eCommerce Platform",
+    "description": "## Overview\n\nA full-featured eCommerce platform built with **ReactJS** frontend and **.NET** backend, providing customers with a seamless online shopping experience for electronics and tech products.\n\n### Features\n- **Product Catalog**: Browse and search through extensive product listings\n- **Shopping Cart**: Add, remove, and manage items with real-time price updates\n- **User Accounts**: Registration, login, and order history tracking\n- **Checkout Process**: Secure payment integration with multiple payment options\n\n### Technical Implementation\n- Responsive design for mobile and desktop\n- Product filtering and sorting capabilities\n- Inventory management integration\n- Order tracking and notification system\n\n### Performance\n- Optimized image loading and lazy loading\n- Fast search with indexed product database\n- Caching strategies for improved load times\n\n> Delivering a modern, user-friendly shopping experience for tech enthusiasts.",
+    "startDate": "2024-08-01",
+    "endDate": "2024-12-20",
+    "images": [
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267508/images/micronics/2_iznzkp.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267508/images/micronics/2_iznzkp.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267508/images/micronics/3_vwkdyj.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267508/images/micronics/3_vwkdyj.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/micronics/4_bveq7d.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/micronics/4_bveq7d.png"
+      }
+    ],
+    "techStack": [
+      "ReactJS",
+      ".NET",
+      "SQL Server",
+      "TypeScript",
+      "Stripe"
+    ]
+  },{
     "title": "Real Estate Website",
     "description": "## Overview\n\nBuilt with the **MERN** stack (MongoDB, Express, React, Node.js) and MUI for a modern, responsive UI. A real estate platform featuring property search, filtering, and detailed listings with agent contact integration.\n\n### Highlights\n- Advanced property search with filters (location, price, beds, amenities)\n- High-quality image galleries and responsive layouts\n- SEO-ready metadata and clean URLs\n\n### Tech Notes\n- MERN + <strong>MUI</strong> for component-driven UI\n- Image carousel with thumbnail preview\n- Optimized assets and lazy loading\n\n> Users can browse, filter, and contact agents effortlessly.",
     "startDate": "2024-03-01",
     "endDate": "2024-06-30",
     "images": [
       {
-        "original": "../../assets/images/real-estate/real_estate1",
-        "thumbnail": "../../assets/images/real-estate/real_estate1"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/IP/1_ts0oxc.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/IP/1_ts0oxc.png"
       },
       {
-        "original": "../../assets/images/real-estate/real_estate2",
-        "thumbnail": "../../assets/images/real-estate/real_estate2"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267510/images/IP/3_mmqh2e.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267510/images/IP/3_mmqh2e.png"
       },
       {
-        "original": "../../assets/images/real-estate/real_estate3",
-        "thumbnail": "../../assets/images/real-estate/real_estate3"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267510/images/IP/4_wspfqe.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267510/images/IP/4_wspfqe.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267510/images/IP/5_dwjyzq.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267510/images/IP/5_dwjyzq.png"
+      },
+      {
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267511/images/IP/Screenshot_1_pbv7iv.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267511/images/IP/Screenshot_1_pbv7iv.png"
       }
     ],
     "techStack": [
@@ -32,16 +117,12 @@
     "endDate": "2024-10-15",
     "images": [
       {
-        "original": "../../assets/images/financial/cfs1",
-        "thumbnail": "../../assets/images/financial/cfs1"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267511/images/financial/cfs1_zqadsl.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267511/images/financial/cfs1_zqadsl.png"
       },
       {
-        "original": "../../assets/images/financial/cfs2",
-        "thumbnail": "../../assets/images/financial/cfs2"
-      },
-      {
-        "original": "../../assets/images/financial/cfs3",
-        "thumbnail": "../../assets/images/financial/cfs3"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/financial/cfs2_cehtr2.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766267509/images/financial/cfs2_cehtr2.png"
       }
     ],
     "techStack": [
