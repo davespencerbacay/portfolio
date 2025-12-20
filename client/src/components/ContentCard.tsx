@@ -1,22 +1,22 @@
-import { Box, Button, Typography, Badge } from '@mui/material'
-import { EyeOutlined } from '@ant-design/icons'
-import { useNavigate } from 'react-router-dom'
+import { Box, Button, Typography, Badge } from "@mui/material";
+import { EyeOutlined } from "@ant-design/icons";
+import { useNavigate } from "react-router-dom";
 
-import React from 'react'
-import MainCard from './MainCard'
+import React from "react";
+import MainCard from "./MainCard";
 
 const ContentCard: React.FC<{
-  thumbnail: string,
-  title: string,
-  description: string,
-  link: string,
-  badge?: string
+  thumbnail: string;
+  title: string;
+  description: string;
+  link: string;
+  badge?: string;
 }> = ({ thumbnail, title, description, link, badge }) => {
-  const navigate = useNavigate()
+  const navigate = useNavigate();
 
   const handleClick = () => {
-    navigate(link)
-  }
+    navigate(link);
+  };
 
   return (
     <MainCard>
@@ -27,15 +27,15 @@ const ContentCard: React.FC<{
           alt={title}
           sx={{
             width: "100%",
-            aspectRatio: '16/9',
-            objectPosition: 'middle',
-            objectFit: 'cover',
+            aspectRatio: "16/9",
+            objectPosition: "middle",
+            objectFit: "cover",
             borderRadius: 2,
           }}
         />
 
         <Box marginBlock={2}>
-          <Box sx={{ display: 'flex', alignItems: 'center', gap: 1, mb: 1 }}>
+          <Box sx={{ display: "flex", alignItems: "center", gap: 1, mb: 1 }}>
             <Typography variant="h6" component="h3">
               {title}
             </Typography>
@@ -44,13 +44,13 @@ const ContentCard: React.FC<{
                 badgeContent={badge}
                 color="error"
                 sx={{
-                  '& .MuiBadge-badge': {
-                    position: 'relative',
-                    transform: 'none',
-                    fontSize: '0.7rem',
-                    padding: '4px 8px',
-                    borderRadius: '4px'
-                  }
+                  "& .MuiBadge-badge": {
+                    position: "relative",
+                    transform: "none",
+                    fontSize: "0.7rem",
+                    padding: "4px 8px",
+                    borderRadius: "4px",
+                  },
                 }}
               />
             )}
@@ -59,10 +59,10 @@ const ContentCard: React.FC<{
             variant="body2"
             color="text.secondary"
             sx={{
-              display: '-webkit-box',
+              display: "-webkit-box",
               WebkitLineClamp: 3,
-              WebkitBoxOrient: 'vertical',
-              overflow: 'hidden'
+              WebkitBoxOrient: "vertical",
+              overflow: "hidden",
             }}
           >
             {description}
@@ -75,14 +75,14 @@ const ContentCard: React.FC<{
             color="primary"
             onClick={handleClick}
             startIcon={<EyeOutlined />}
-            size='small'
+            size="small"
           >
             View Project
           </Button>
         </Box>
       </Box>
     </MainCard>
-  )
-}
+  );
+};
 
-export default ContentCard
+export default ContentCard;
