@@ -2,6 +2,7 @@
   
   {
     "title": "Audit Management System",
+    "badge": "Private",
     "description": "## Overview\n\nA comprehensive audit application built with **ReactJS** and **.NET** backend, enabling users to manage and customize forms based on their specific requirements.\n\n### Key Features\n- **Form Designer**: Intuitive drag-and-drop interface for creating custom audit forms\n- **Dynamic Forms**: User-generated forms with flexible field configurations\n- **Pre-built Templates**: Ready-to-use custom forms designed by developers for common audit scenarios\n- **Form Management**: Full CRUD operations for form templates and submissions\n\n### Technical Highlights\n- Component-based form builder with real-time preview\n- Role-based access control for form management\n- Data validation and audit trail logging\n- Export capabilities for audit reports\n\n> Empowering auditors with flexible, customizable forms tailored to their workflow.",
     "startDate": "2024-01-15",
     "endDate": "2024-05-30",
@@ -25,6 +26,7 @@
   },
   {
     "title": "Enterprise Tax & Expense Platform",
+    "badge": "Private",
     "description": "## Overview\n\nAn enterprise-grade application built with **ReactJS** and **.NET** for tracking taxes across partner companies and employees, with integrated expense management and identity access control.\n\n### Core Modules\n\n#### Tax Tracking\n- Monitor tax obligations per partner company\n- Employee tax contribution tracking\n- Automated tax calculations and reporting\n\n#### Ticketing System\n- Expense claims for international travel\n- Complete expense tracking including flights, accommodation, meals, and incidentals\n- Approval workflow for expense reimbursements\n\n#### IAM System\n- Role-based feature restrictions\n- Granular permission management\n- User access auditing and compliance\n\n### Technical Stack\n- Secure authentication with JWT tokens\n- Real-time notifications for ticket updates\n- Comprehensive reporting dashboard\n\n> Streamlining tax compliance and expense management for multinational operations.",
     "startDate": "2024-06-01",
     "endDate": "2024-11-15",
@@ -139,16 +141,16 @@
     "endDate": "2025-04-20",
     "images": [
       {
-        "original": "../../assets/images/e-commerce/ecom_1",
-        "thumbnail": "../../assets/images/e-commerce/ecom_1"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766268342/ecom_1_iynfrv.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766268342/ecom_1_iynfrv.png"
       },
       {
-        "original": "../../assets/images/e-commerce/ecom_2",
-        "thumbnail": "../../assets/images/e-commerce/ecom_2"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766268342/ecom_2_ndd5i3.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766268342/ecom_2_ndd5i3.png"
       },
       {
-        "original": "../../assets/images/e-commerce/ecom_3",
-        "thumbnail": "../../assets/images/e-commerce/ecom_3"
+        "original": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766268342/ecom_3_dahshv.png",
+        "thumbnail": "https://res.cloudinary.com/dv6kvjoed/image/upload/v1766268342/ecom_3_dahshv.png"
       }
     ],
     "techStack": [

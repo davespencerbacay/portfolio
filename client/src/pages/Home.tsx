@@ -62,6 +62,7 @@ const Projects: React.FC = () => {
             proj.images?.[0]?.thumbnail || proj.images?.[0]?.original || "";
           const thumb = resolveImage(rawThumb);
           const preview = stripMarkdown(proj.description);
+          const badge = (proj as { badge?: string }).badge;
           return (
             <Grid key={proj.title} size={{ sm: 12, md: 4 }}>
               <ContentCard
@@ -69,6 +70,7 @@ const Projects: React.FC = () => {
                 description={preview}
                 link={`/projects/${index + 1}`}
                 thumbnail={thumb}
+                badge={badge}
               />
             </Grid>
           );

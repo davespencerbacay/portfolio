@@ -19,11 +19,13 @@ const ProjectDetails: React.FC = () => {
   const project = projects[idx]
   const images = project?.images ?? []
   const descriptionMd = project?.description ?? ''
+  const badge = (project as { badge?: string }).badge
   return (
     <Container>
       <TitleTag
         title={project?.title || 'Project'}
         description={'Project timeline: ' + (convertToWordDate({ inputDate: project?.startDate })) + ' → ' + (convertToWordDate({ inputDate: project?.endDate }))}
+        badge={badge}
       />
 
       <MainCard sx={{ mb: 2 }}>
