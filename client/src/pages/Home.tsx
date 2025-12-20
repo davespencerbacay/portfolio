@@ -1,34 +1,34 @@
-import { Box, Container, Grid } from '@mui/material'
+import { Box, Container, Grid } from "@mui/material";
 
-import React, { useEffect } from 'react'
+import React, { useEffect } from "react";
 
 // components
-import Divider from '../components/Divider'
+import Divider from "../components/Divider";
 
 // sections
-import AboutMe from '../sections/home/AboutMe'
-import Services from '../sections/home/Services'
-import Connect from '../sections/home/Connect'
-import Tools from '../sections/home/Tools'
-import Contact from '../sections/home/Contact'
-import Projects from '../sections/home/Projects'
-import WorkProcess from '../sections/home/WorkProcess'
-import ProjectList from './Projects'
-import Marquee from 'react-fast-marquee'
-import { useLocation } from 'react-router-dom'
+import AboutMe from "../sections/home/AboutMe";
+import Services from "../sections/home/Services";
+import Connect from "../sections/home/Connect";
+import Tools from "../sections/home/Tools";
+import Contact from "../sections/home/Contact";
+import Projects from "../sections/home/Projects";
+import WorkProcess from "../sections/home/WorkProcess";
+import ProjectList from "./Projects";
+import Marquee from "react-fast-marquee";
+import { useLocation } from "react-router-dom";
 
 const Home: React.FC = () => {
-  const location = useLocation()
-  const isHashLink = location.hash === '#projects'
+  const location = useLocation();
+  const isHashLink = location.hash === "#projects";
 
   useEffect(() => {
     if (isHashLink) {
-      const target = document.getElementById('projects')
+      const target = document.getElementById("projects");
       if (target) {
-        target.scrollIntoView({ behavior: 'smooth', block: 'start' })
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     }
-  }, [isHashLink])
+  }, [isHashLink]);
 
   return (
     <React.Fragment>
@@ -59,26 +59,27 @@ const Home: React.FC = () => {
         </Grid>
       </Container>
 
-      <Box
-        marginBlock={10}
-        sx={{ ml: 'calc(50% - 50vw)' }}
-      >
+      <Box marginBlock={10} sx={{ ml: "calc(50% - 50vw)" }}>
         <Marquee pauseOnHover gradient gradientWidth={60} speed={40} autoFill>
           {(() => {
             const items = [
-              'Information Technology',
-              'Certified Full Stack Web Developer',
-              'STI College Dasmarinas',
+              "Information Technology",
+              "Certified Full Stack Web Developer",
+              "STI College Dasmarinas",
             ];
             const classes = [
-              'marquee-text marquee-text--blue',
-              'marquee-text marquee-text--green',
-              'marquee-text marquee-text--purple',
-              'marquee-text marquee-text--yellow',
-              'marquee-text marquee-text--red',
+              "marquee-text marquee-text--blue",
+              "marquee-text marquee-text--green",
+              "marquee-text marquee-text--purple",
+              "marquee-text marquee-text--yellow",
+              "marquee-text marquee-text--red",
             ];
             return items.map((text, idx) => (
-              <span key={idx} className={classes[idx % classes.length]} style={{ marginInline: 24 }}>
+              <span
+                key={idx}
+                className={classes[idx % classes.length]}
+                style={{ marginInline: 24 }}
+              >
                 {text}
               </span>
             ));
@@ -92,7 +93,7 @@ const Home: React.FC = () => {
         </Box>
       </Container>
     </React.Fragment>
-  )
-}
+  );
+};
 
-export default Home
+export default Home;
