@@ -33,7 +33,7 @@ const Connect: React.FC = () => {
         </Typography>
       </Box>
 
-      <Stack
+      {/* <Stack
         direction="row"
         flexWrap="wrap"
         justifyContent="center"
@@ -66,7 +66,7 @@ const Connect: React.FC = () => {
         >
           Github
         </Button>
-      </Stack>
+      </Stack> */}
 
       <Box marginBlock={3}>
         <Typography

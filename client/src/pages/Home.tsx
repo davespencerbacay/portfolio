@@ -107,7 +107,7 @@ const Home: React.FC = () => {
             {/* <Projects /> */}
             {/* <Divider /> */}
 
-            <Contact />
+            {/* <Contact /> */}
           </Grid>
 
           <Grid size={{ xs: 12, md: 4 }}>
