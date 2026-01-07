@@ -10,7 +10,6 @@ import AboutMe from "../sections/home/AboutMe";
 import Services from "../sections/home/Services";
 import Connect from "../sections/home/Connect";
 import Tools from "../sections/home/Tools";
-import Contact from "../sections/home/Contact";
 import WorkProcess from "../sections/home/WorkProcess";
 import Marquee from "react-fast-marquee";
 import { useLocation } from "react-router-dom";

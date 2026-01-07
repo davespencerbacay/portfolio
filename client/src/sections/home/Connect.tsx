@@ -1,6 +1,4 @@
-import { Box, Button, Stack, Typography } from "@mui/material";
-import { GithubOutlined, LinkedinOutlined } from "@ant-design/icons";
-
+import { Box, Typography } from "@mui/material";
 import React from "react";
 import MainCard from "../../components/MainCard";
 
